@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Zen Maru Gothic", ui-sans-serif, system-ui, sans-serif;
+  --color-primary: #A3B18A;
+  --color-secondary: #E07A5F;
+  --color-accent: #F2CC8F;
+  --color-warm: #3D5A80;
+  --color-dark: #2C3E50;
+  --color-bg: #FAF9F6;
+}
+
+body {
+  @apply bg-bg text-dark font-sans;
+}
+
+@keyframes bounce-dot {
+  0%, 80%, 100% { transform: scale(0); }
+  40% { transform: scale(1.0); }
+}
+
+.animate-bounce-dot {
+  animation: bounce-dot 1.4s infinite ease-in-out both;
+}
+
